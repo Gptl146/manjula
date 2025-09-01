@@ -1,0 +1,1 @@
+full stack is a software used to develop front end and back end of the app.
